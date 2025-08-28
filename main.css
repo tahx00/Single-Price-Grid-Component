@@ -1,0 +1,113 @@
+body {
+  height: 100vh;
+
+  background-color: #e6eff6;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  margin: 60px;
+
+  display: grid;
+  grid-template-columns: repeat(10, minmax(40px, 1fr));
+  grid-template-rows: repeat(10, minmax(30px, 1fr));
+  min-width: 500px;
+  min-height: 300px;
+  box-shadow: 2px 2px 5px rgb(161, 141, 141),
+    -5px -5px 10px rgba(154, 151, 151, 0.307);
+}
+.wpart {
+  background-color: #ffffff;
+
+  grid-column: span 10;
+  grid-row: span 5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 30px;
+}
+.lpart {
+  padding-left: 80px;
+  padding-right: 80px;
+  background-color: #4abebd;
+  grid-column: 6/11;
+  grid-row: span 5;
+  line-height: 18px;
+  padding-top: 35px;
+}
+.dpart {
+  padding: 20px;
+  padding-top: 35px;
+  background-color: #2bb3b1;
+  grid-column: 1/6;
+  grid-row: span 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title {
+  font-size: 150%;
+  font-weight: 700;
+  margin-top: 2%;
+  color: hsl(179, 62%, 43%);
+}
+.spann {
+  font-weight: 700;
+  color: #bfdf32;
+  font-size: 120%;
+
+  margin-bottom: 3%;
+}
+.spannn {
+  font-size: medium;
+  color: hsl(210, 2%, 41%);
+}
+.title2 {
+  font-weight: 700;
+  color: #ede9e9;
+  margin-left: 7%;
+  display: block;
+  padding-bottom: 8px;
+}
+.n29 {
+  font-size: 200%;
+  display: inline-block;
+  font-weight: 600;
+  color: #ede9e9;
+}
+.month {
+  margin: 20px;
+  color: #76cccc;
+  position: relative;
+  top: -5px;
+}
+.full {
+  display: block;
+  padding-top: 7px;
+  color: #ffffff;
+  padding-bottom: 20px;
+}
+.sign {
+  height: 60px;
+  width: 180px;
+  background-color: #bfdf32;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  font-weight: 600;
+  margin-top: 5px;
+}
+.fully {
+  display: block;
+  color: #abdada;
+  font-size: small;
+  padding-bottom: 20px;
+}
